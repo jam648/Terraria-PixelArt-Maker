@@ -1,0 +1,2103 @@
+[
+    {
+        "id": 0,
+        "name": "木材",
+        "rgb": [
+            151,
+            106,
+            75
+        ],
+        "warning_level": 0,
+        "name_en": "Wood"
+    },
+    {
+        "id": 1,
+        "name": "エボンウッド",
+        "rgb": [
+            104,
+            100,
+            126
+        ],
+        "warning_level": 0,
+        "name_en": "Ebonwood"
+    },
+    {
+        "id": 2,
+        "name": "シェイドウッド",
+        "rgb": [
+            88,
+            104,
+            117
+        ],
+        "warning_level": 0,
+        "name_en": "Shadewood"
+    },
+    {
+        "id": 3,
+        "name": "スプーキーウッド",
+        "rgb": [
+            56,
+            48,
+            97
+        ],
+        "warning_level": 0,
+        "name_en": "Spooky Wood"
+    },
+    {
+        "id": 4,
+        "name": "パールウッド",
+        "rgb": [
+            148,
+            133,
+            97
+        ],
+        "warning_level": 0,
+        "name_en": "Pearlwood"
+    },
+    {
+        "id": 5,
+        "name": "ボレアルウッド",
+        "rgb": [
+            96,
+            77,
+            63
+        ],
+        "warning_level": 0,
+        "name_en": "Boreal Wood"
+    },
+    {
+        "id": 6,
+        "name": "マホガニー",
+        "rgb": [
+            145,
+            81,
+            85
+        ],
+        "warning_level": 0,
+        "name_en": "Rich Mahogany"
+    },
+    {
+        "id": 7,
+        "name": "ヤシの木",
+        "rgb": [
+            197,
+            170,
+            103
+        ],
+        "warning_level": 0,
+        "name_en": "Palm Wood"
+    },
+    {
+        "id": 8,
+        "name": "王朝風木材",
+        "rgb": [
+            117,
+            61,
+            25
+        ],
+        "warning_level": 0,
+        "name_en": "Dynasty Wood"
+    },
+    {
+        "id": 9,
+        "name": "木の梁",
+        "rgb": [
+            73,
+            50,
+            36
+        ],
+        "warning_level": 1,
+        "name_en": "Wooden Beam"
+    },
+    {
+        "id": 10,
+        "name": "うごく炎ブロック",
+        "rgb": [
+            253,
+            62,
+            3
+        ],
+        "warning_level": 2,
+        "name_en": "Living Fire Block"
+    },
+    {
+        "id": 11,
+        "name": "うごく呪いの炎ブロック",
+        "rgb": [
+            96,
+            247,
+            1
+        ],
+        "warning_level": 2,
+        "name_en": "Living Cursed Fire Block"
+    },
+    {
+        "id": 12,
+        "name": "うごく悪魔の炎ブロック",
+        "rgb": [
+            105,
+            74,
+            202
+        ],
+        "warning_level": 2,
+        "name_en": "Living Demon Fire Block"
+    },
+    {
+        "id": 13,
+        "name": "うごく氷の炎ブロック",
+        "rgb": [
+            28,
+            239,
+            254
+        ],
+        "warning_level": 2,
+        "name_en": "Living Frost Fire Block"
+    },
+    {
+        "id": 14,
+        "name": "うごくイコルのブロック",
+        "rgb": [
+            254,
+            202,
+            80
+        ],
+        "warning_level": 2,
+        "name_en": "Living Ichor Block"
+    },
+    {
+        "id": 15,
+        "name": "うごくとても明るい炎ブロック",
+        "rgb": [
+            131,
+            251,
+            244
+        ],
+        "warning_level": 2,
+        "name_en": "Living Ultrabright Fire Block"
+    },
+    {
+        "id": 16,
+        "name": "煙ブロック",
+        "rgb": [
+            31,
+            31,
+            31
+        ],
+        "warning_level": 2,
+        "name_en": "Smoke Block"
+    },
+    {
+        "id": 17,
+        "name": "ブルーストリーマー",
+        "rgb": [
+            91,
+            186,
+            239
+        ],
+        "warning_level": 1,
+        "name_en": "Blue Streamer"
+    },
+    {
+        "id": 18,
+        "name": "グリーンストリーマー",
+        "rgb": [
+            92,
+            239,
+            91
+        ],
+        "warning_level": 1,
+        "name_en": "Green Streamer"
+    },
+    {
+        "id": 19,
+        "name": "ピンクストリーマー",
+        "rgb": [
+            239,
+            91,
+            147
+        ],
+        "warning_level": 1,
+        "name_en": "Pink Streamer"
+    },
+    {
+        "id": 20,
+        "name": "大理石の柱",
+        "rgb": [
+            148,
+            158,
+            184
+        ],
+        "warning_level": 1,
+        "name_en": "Marble Column"
+    },
+    {
+        "id": 21,
+        "name": "ほくぶの梁",
+        "rgb": [
+            76,
+            57,
+            44
+        ],
+        "warning_level": 1,
+        "name_en": "Boreal Beam"
+    },
+    {
+        "id": 22,
+        "name": "リッチマカボニーの梁",
+        "rgb": [
+            124,
+            60,
+            65
+        ],
+        "warning_level": 1,
+        "name_en": "Rich Mahogany Beam"
+    },
+    {
+        "id": 23,
+        "name": "グラナイト柱",
+        "rgb": [
+            30,
+            26,
+            84
+        ],
+        "warning_level": 1,
+        "name_en": "Granite Column"
+    },
+    {
+        "id": 24,
+        "name": "さがん柱",
+        "rgb": [
+            178,
+            103,
+            57
+        ],
+        "warning_level": 1,
+        "name_en": "Sandstone Column"
+    },
+    {
+        "id": 25,
+        "name": "キノコ梁",
+        "rgb": [
+            172,
+            155,
+            110
+        ],
+        "warning_level": 1,
+        "name_en": "Mushroom Beam"
+    },
+    {
+        "id": 26,
+        "name": "つち",
+        "rgb": [
+            151,
+            106,
+            75
+        ],
+        "warning_level": 0,
+        "name_en": "Dirt Block"
+    },
+    {
+        "id": 27,
+        "name": "いし",
+        "rgb": [
+            128,
+            128,
+            128
+        ],
+        "warning_level": 0,
+        "name_en": "Stone Block"
+    },
+    {
+        "id": 28,
+        "name": "ねんど",
+        "rgb": [
+            146,
+            81,
+            68
+        ],
+        "warning_level": 0,
+        "name_en": "Clay Block"
+    },
+    {
+        "id": 29,
+        "name": "ガラス",
+        "rgb": [
+            199,
+            245,
+            253
+        ],
+        "warning_level": 0,
+        "name_en": "Glass"
+    },
+    {
+        "id": 30,
+        "name": "サボテン",
+        "rgb": [
+            73,
+            119,
+            17
+        ],
+        "warning_level": 0,
+        "name_en": "Cactus"
+    },
+    {
+        "id": 31,
+        "name": "どろ",
+        "rgb": [
+            92,
+            68,
+            73
+        ],
+        "warning_level": 0,
+        "name_en": "Mud Block"
+    },
+    {
+        "id": 32,
+        "name": "青い王朝風屋根板",
+        "rgb": [
+            87,
+            150,
+            154
+        ],
+        "warning_level": 0,
+        "name_en": "Blue Dynasty Shingles"
+    },
+    {
+        "id": 33,
+        "name": "青い星ブロック",
+        "rgb": [
+            5,
+            5,
+            5
+        ],
+        "warning_level": 0,
+        "name_en": "Blue Starry Block"
+    },
+    {
+        "id": 34,
+        "name": "青チーム",
+        "rgb": [
+            39,
+            94,
+            168
+        ],
+        "warning_level": 0,
+        "name_en": "Blue Team Block"
+    },
+    {
+        "id": 35,
+        "name": "青レンガ",
+        "rgb": [
+            66,
+            84,
+            108
+        ],
+        "warning_level": 0,
+        "name_en": "Blue Brick"
+    },
+    {
+        "id": 36,
+        "name": "赤い王朝風屋根板",
+        "rgb": [
+            204,
+            93,
+            73
+        ],
+        "warning_level": 0,
+        "name_en": "Red Dynasty Shingles"
+    },
+    {
+        "id": 37,
+        "name": "赤チーム",
+        "rgb": [
+            168,
+            38,
+            47
+        ],
+        "warning_level": 0,
+        "name_en": "Red Team Block"
+    },
+    {
+        "id": 38,
+        "name": "赤の漆喰",
+        "rgb": [
+            239,
+            141,
+            126
+        ],
+        "warning_level": 0,
+        "name_en": "Red Stucco"
+    },
+    {
+        "id": 39,
+        "name": "赤レンガ",
+        "rgb": [
+            181,
+            61,
+            58
+        ],
+        "warning_level": 0,
+        "name_en": "Red Brick"
+    },
+    {
+        "id": 40,
+        "name": "アクセントになる石の平らな板",
+        "rgb": [
+            128,
+            128,
+            128
+        ],
+        "warning_level": 0,
+        "name_en": "Accent Stone Slab"
+    },
+    {
+        "id": 41,
+        "name": "アスファルトブロック",
+        "rgb": [
+            62,
+            61,
+            52
+        ],
+        "warning_level": 0,
+        "name_en": "Asphalt Block"
+    },
+    {
+        "id": 42,
+        "name": "アダマンタイト鉱石",
+        "rgb": [
+            128,
+            26,
+            52
+        ],
+        "warning_level": 0,
+        "name_en": "Adamantite Ore"
+    },
+    {
+        "id": 43,
+        "name": "アダマンタイトの梁",
+        "rgb": [
+            128,
+            26,
+            52
+        ],
+        "warning_level": 0,
+        "name_en": "Adamantite Beam"
+    },
+    {
+        "id": 44,
+        "name": "雨雲",
+        "rgb": [
+            147,
+            144,
+            178
+        ],
+        "warning_level": 0,
+        "name_en": "Rain Cloud"
+    },
+    {
+        "id": 45,
+        "name": "アメジストジェムスパークブロック",
+        "rgb": [
+            221,
+            79,
+            255
+        ],
+        "warning_level": 0,
+        "name_en": "Amethyst Gemspark Block"
+    },
+    {
+        "id": 46,
+        "name": "アメジストブロック",
+        "rgb": [
+            140,
+            58,
+            166
+        ],
+        "warning_level": 0,
+        "name_en": "Amethyst Block"
+    },
+    {
+        "id": 47,
+        "name": "アンチポータル",
+        "rgb": [
+            165,
+            159,
+            153
+        ],
+        "warning_level": 0,
+        "name_en": "Anti-Portal Block"
+    },
+    {
+        "id": 48,
+        "name": "アンバージェムスパークブロック",
+        "rgb": [
+            255,
+            145,
+            79
+        ],
+        "warning_level": 0,
+        "name_en": "Amber Gemspark Block"
+    },
+    {
+        "id": 49,
+        "name": "石の平らな板",
+        "rgb": [
+            128,
+            128,
+            128
+        ],
+        "warning_level": 0,
+        "name_en": "Stone Slab"
+    },
+    {
+        "id": 50,
+        "name": "エボンストーンレンガ",
+        "rgb": [
+            128,
+            133,
+            184
+        ],
+        "warning_level": 0,
+        "name_en": "Ebonstone Brick"
+    },
+    {
+        "id": 51,
+        "name": "エメラルドジェムスパークブロック",
+        "rgb": [
+            79,
+            255,
+            89
+        ],
+        "warning_level": 0,
+        "name_en": "Emerald Gemspark Block"
+    },
+    {
+        "id": 52,
+        "name": "エメラルドブロック",
+        "rgb": [
+            56,
+            150,
+            97
+        ],
+        "warning_level": 0,
+        "name_en": "Emerald Block"
+    },
+    {
+        "id": 53,
+        "name": "大きな竹",
+        "rgb": [
+            165,
+            168,
+            26
+        ],
+        "warning_level": 0,
+        "name_en": "Large Bamboo"
+    },
+    {
+        "id": 54,
+        "name": "おばかなピンク風船",
+        "rgb": [
+            255,
+            66,
+            152
+        ],
+        "warning_level": 0,
+        "name_en": "Silly Pink Balloon"
+    },
+    {
+        "id": 55,
+        "name": "おばかな緑風船",
+        "rgb": [
+            0,
+            206,
+            180
+        ],
+        "warning_level": 0,
+        "name_en": "Silly Green Balloon"
+    },
+    {
+        "id": 56,
+        "name": "おばかな紫風船",
+        "rgb": [
+            179,
+            132,
+            255
+        ],
+        "warning_level": 0,
+        "name_en": "Silly Purple Balloon"
+    },
+    {
+        "id": 57,
+        "name": "オリハルコン鉱石",
+        "rgb": [
+            231,
+            96,
+            228
+        ],
+        "warning_level": 0,
+        "name_en": "Orichalcum Ore"
+    },
+    {
+        "id": 58,
+        "name": "かこうがんブロック",
+        "rgb": [
+            50,
+            46,
+            104
+        ],
+        "warning_level": 0,
+        "name_en": "Granite Block"
+    },
+    {
+        "id": 59,
+        "name": "火星人の電線メッキ",
+        "rgb": [
+            55,
+            97,
+            155
+        ],
+        "warning_level": 0,
+        "name_en": "Martian Conduit Plating"
+    },
+    {
+        "id": 60,
+        "name": "硬い砂",
+        "rgb": [
+            212,
+            192,
+            100
+        ],
+        "warning_level": 0,
+        "name_en": "Hardened Sand"
+    },
+    {
+        "id": 61,
+        "name": "紙吹雪のブロック",
+        "rgb": [
+            200,
+            246,
+            254
+        ],
+        "warning_level": 0,
+        "name_en": "Confetti Block"
+    },
+    {
+        "id": 62,
+        "name": "頑丈な化石",
+        "rgb": [
+            255,
+            227,
+            132
+        ],
+        "warning_level": 0,
+        "name_en": "Sturdy Fossil"
+    },
+    {
+        "id": 63,
+        "name": "黄色チーム",
+        "rgb": [
+            242,
+            221,
+            100
+        ],
+        "warning_level": 0,
+        "name_en": "Yellow Team Block"
+    },
+    {
+        "id": 64,
+        "name": "黄色の漆喰",
+        "rgb": [
+            190,
+            171,
+            94
+        ],
+        "warning_level": 0,
+        "name_en": "Yellow Stucco"
+    },
+    {
+        "id": 65,
+        "name": "木の棘",
+        "rgb": [
+            145,
+            81,
+            85
+        ],
+        "warning_level": 0,
+        "name_en": "Wooden Spike"
+    },
+    {
+        "id": 66,
+        "name": "キャンディブロック",
+        "rgb": [
+            192,
+            30,
+            30
+        ],
+        "warning_level": 0,
+        "name_en": "Candy Cane Block"
+    },
+    {
+        "id": 67,
+        "name": "金鉱石",
+        "rgb": [
+            185,
+            164,
+            23
+        ],
+        "warning_level": 0,
+        "name_en": "Gold Ore"
+    },
+    {
+        "id": 68,
+        "name": "銀鉱石",
+        "rgb": [
+            185,
+            194,
+            195
+        ],
+        "warning_level": 0,
+        "name_en": "Silver Ore"
+    },
+    {
+        "id": 69,
+        "name": "金の星ブロック",
+        "rgb": [
+            5,
+            5,
+            5
+        ],
+        "warning_level": 0,
+        "name_en": "Gold Starry Block"
+    },
+    {
+        "id": 70,
+        "name": "金レンガ",
+        "rgb": [
+            185,
+            164,
+            23
+        ],
+        "warning_level": 0,
+        "name_en": "Gold Brick"
+    },
+    {
+        "id": 71,
+        "name": "銀レンガ",
+        "rgb": [
+            185,
+            194,
+            195
+        ],
+        "warning_level": 0,
+        "name_en": "Silver Brick"
+    },
+    {
+        "id": 72,
+        "name": "雲",
+        "rgb": [
+            223,
+            255,
+            255
+        ],
+        "warning_level": 0,
+        "name_en": "Cloud"
+    },
+    {
+        "id": 73,
+        "name": "蜘蛛の巣ブロック",
+        "rgb": [
+            202,
+            174,
+            165
+        ],
+        "warning_level": 0,
+        "name_en": "Spider Block"
+    },
+    {
+        "id": 74,
+        "name": "グリーンキャンディ",
+        "rgb": [
+            43,
+            192,
+            30
+        ],
+        "warning_level": 0,
+        "name_en": "Green Candy Cane Block"
+    },
+    {
+        "id": 75,
+        "name": "クリスタルブロック",
+        "rgb": [
+            87,
+            21,
+            144
+        ],
+        "warning_level": 0,
+        "name_en": "Crystal Block"
+    },
+    {
+        "id": 76,
+        "name": "クリムストーンレンガ",
+        "rgb": [
+            108,
+            34,
+            35
+        ],
+        "warning_level": 0,
+        "name_en": "Crimstone Brick"
+    },
+    {
+        "id": 77,
+        "name": "クリムタン鉱石",
+        "rgb": [
+            125,
+            55,
+            65
+        ],
+        "warning_level": 0,
+        "name_en": "Crimtane Ore"
+    },
+    {
+        "id": 78,
+        "name": "クリムタンレンガ",
+        "rgb": [
+            236,
+            74,
+            79
+        ],
+        "warning_level": 0,
+        "name_en": "Crimtane Brick"
+    },
+    {
+        "id": 79,
+        "name": "グレーの漆喰",
+        "rgb": [
+            170,
+            171,
+            157
+        ],
+        "warning_level": 0,
+        "name_en": "Gray Stucco"
+    },
+    {
+        "id": 80,
+        "name": "グレーレンガ",
+        "rgb": [
+            127,
+            127,
+            127
+        ],
+        "warning_level": 0,
+        "name_en": "Gray Brick"
+    },
+    {
+        "id": 81,
+        "name": "くろレンガ",
+        "rgb": [
+            107,
+            92,
+            108
+        ],
+        "warning_level": 0,
+        "name_en": "Black Brick"
+    },
+    {
+        "id": 82,
+        "name": "クロロレンガ",
+        "rgb": [
+            149,
+            211,
+            89
+        ],
+        "warning_level": 0,
+        "name_en": "Chlorophyte Brick"
+    },
+    {
+        "id": 83,
+        "name": "こうし",
+        "rgb": [
+            59,
+            59,
+            59
+        ],
+        "warning_level": 0,
+        "name_en": "Grate"
+    },
+    {
+        "id": 84,
+        "name": "凍ったスライムブロック",
+        "rgb": [
+            97,
+            199,
+            224
+        ],
+        "warning_level": 0,
+        "name_en": "Frozen Slime Block"
+    },
+    {
+        "id": 85,
+        "name": "コーラルストーンブロック",
+        "rgb": [
+            234,
+            113,
+            80
+        ],
+        "warning_level": 0,
+        "name_en": "Coralstone Block"
+    },
+    {
+        "id": 86,
+        "name": "氷ブロック",
+        "rgb": [
+            144,
+            194,
+            231
+        ],
+        "warning_level": 0,
+        "name_en": "Ice Block"
+    },
+    {
+        "id": 87,
+        "name": "氷レンガ",
+        "rgb": [
+            123,
+            175,
+            200
+        ],
+        "warning_level": 0,
+        "name_en": "Ice Brick"
+    },
+    {
+        "id": 88,
+        "name": "黒曜石",
+        "rgb": [
+            43,
+            40,
+            84
+        ],
+        "warning_level": 0,
+        "name_en": "Obsidian"
+    },
+    {
+        "id": 89,
+        "name": "黒曜石レンガ",
+        "rgb": [
+            25,
+            25,
+            25
+        ],
+        "warning_level": 0,
+        "name_en": "Obsidian Brick"
+    },
+    {
+        "id": 90,
+        "name": "琥珀ブロック",
+        "rgb": [
+            233,
+            180,
+            90
+        ],
+        "warning_level": 0,
+        "name_en": "Amber Block"
+    },
+    {
+        "id": 91,
+        "name": "コバルト鉱石",
+        "rgb": [
+            11,
+            80,
+            143
+        ],
+        "warning_level": 0,
+        "name_en": "Cobalt Ore"
+    },
+    {
+        "id": 92,
+        "name": "コバルトレンガ",
+        "rgb": [
+            11,
+            80,
+            143
+        ],
+        "warning_level": 0,
+        "name_en": "Cobalt Brick"
+    },
+    {
+        "id": 93,
+        "name": "こんがり蜂蜜",
+        "rgb": [
+            131,
+            79,
+            12
+        ],
+        "warning_level": 0,
+        "name_en": "Crispy Honey Block"
+    },
+    {
+        "id": 94,
+        "name": "コンベアベルト",
+        "rgb": [
+            65,
+            75,
+            90
+        ],
+        "warning_level": 0,
+        "name_en": "Conveyor Belt"
+    },
+    {
+        "id": 95,
+        "name": "砂漠の化石",
+        "rgb": [
+            211,
+            148,
+            88
+        ],
+        "warning_level": 0,
+        "name_en": "Desert Fossil"
+    },
+    {
+        "id": 96,
+        "name": "サファイアジェムスパークブロック",
+        "rgb": [
+            79,
+            102,
+            255
+        ],
+        "warning_level": 0,
+        "name_en": "Sapphire Gemspark Block"
+    },
+    {
+        "id": 97,
+        "name": "サファイアブロック",
+        "rgb": [
+            109,
+            140,
+            182
+        ],
+        "warning_level": 0,
+        "name_en": "Sapphire Block"
+    },
+    {
+        "id": 98,
+        "name": "サンドストーンの平らな板",
+        "rgb": [
+            190,
+            171,
+            94
+        ],
+        "warning_level": 0,
+        "name_en": "Sandstone Slab"
+    },
+    {
+        "id": 99,
+        "name": "サンドストーンブロック",
+        "rgb": [
+            197,
+            123,
+            78
+        ],
+        "warning_level": 0,
+        "name_en": "Sandstone Block"
+    },
+    {
+        "id": 100,
+        "name": "サンドストーンレンガ",
+        "rgb": [
+            190,
+            171,
+            94
+        ],
+        "warning_level": 0,
+        "name_en": "Sandstone Brick"
+    },
+    {
+        "id": 101,
+        "name": "サンドフォールブロック",
+        "rgb": [
+            211,
+            198,
+            111
+        ],
+        "warning_level": 0,
+        "name_en": "Sandfall Block"
+    },
+    {
+        "id": 102,
+        "name": "サンプレートブロック",
+        "rgb": [
+            212,
+            178,
+            27
+        ],
+        "warning_level": 0,
+        "name_en": "Sunplate Block"
+    },
+    {
+        "id": 103,
+        "name": "灼熱のカケラ",
+        "rgb": [
+            249,
+            75,
+            7
+        ],
+        "warning_level": 0,
+        "name_en": "Solar Fragment Block"
+    },
+    {
+        "id": 104,
+        "name": "シャボン玉",
+        "rgb": [
+            250,
+            208,
+            239
+        ],
+        "warning_level": 2,
+        "name_en": "Bubble"
+    },
+    {
+        "id": 105,
+        "name": "シュルームメッキ",
+        "rgb": [
+            44,
+            26,
+            233
+        ],
+        "warning_level": 0,
+        "name_en": "Shroomite Plating"
+    },
+    {
+        "id": 106,
+        "name": "白チーム",
+        "rgb": [
+            196,
+            193,
+            215
+        ],
+        "warning_level": 0,
+        "name_en": "White Team Block"
+    },
+    {
+        "id": 107,
+        "name": "すず鉱石",
+        "rgb": [
+            129,
+            125,
+            93
+        ],
+        "warning_level": 0,
+        "name_en": "Tin Ore"
+    },
+    {
+        "id": 108,
+        "name": "スターダストのカケラのブロック",
+        "rgb": [
+            22,
+            173,
+            253
+        ],
+        "warning_level": 0,
+        "name_en": "Stardust Fragment Block"
+    },
+    {
+        "id": 109,
+        "name": "スノーフォールブロック",
+        "rgb": [
+            190,
+            222,
+            231
+        ],
+        "warning_level": 0,
+        "name_en": "Snowfall Block"
+    },
+    {
+        "id": 110,
+        "name": "スパイク",
+        "rgb": [
+            127,
+            127,
+            127
+        ],
+        "warning_level": 0,
+        "name_en": "Spike"
+    },
+    {
+        "id": 111,
+        "name": "スライムブロック",
+        "rgb": [
+            55,
+            120,
+            254
+        ],
+        "warning_level": 0,
+        "name_en": "Slime Block"
+    },
+    {
+        "id": 112,
+        "name": "ダイアモンドジェムスパークブロック",
+        "rgb": [
+            239,
+            239,
+            246
+        ],
+        "warning_level": 0,
+        "name_en": "Diamond Gemspark Block"
+    },
+    {
+        "id": 113,
+        "name": "ダイアモンドブロック",
+        "rgb": [
+            124,
+            191,
+            196
+        ],
+        "warning_level": 0,
+        "name_en": "Diamond Block"
+    },
+    {
+        "id": 114,
+        "name": "太陽レンガ",
+        "rgb": [
+            253,
+            158,
+            35
+        ],
+        "warning_level": 0,
+        "name_en": "Solar Brick"
+    },
+    {
+        "id": 115,
+        "name": "大理石ブロック",
+        "rgb": [
+            168,
+            178,
+            203
+        ],
+        "warning_level": 0,
+        "name_en": "Marble Block"
+    },
+    {
+        "id": 116,
+        "name": "滝ブロック",
+        "rgb": [
+            9,
+            61,
+            191
+        ],
+        "warning_level": 0,
+        "name_en": "Waterfall Block"
+    },
+    {
+        "id": 117,
+        "name": "竹",
+        "rgb": [
+            165,
+            168,
+            25
+        ],
+        "warning_level": 0,
+        "name_en": "Bamboo"
+    },
+    {
+        "id": 118,
+        "name": "ダングステン鉱石",
+        "rgb": [
+            132,
+            157,
+            127
+        ],
+        "warning_level": 0,
+        "name_en": "Tungsten Ore"
+    },
+    {
+        "id": 119,
+        "name": "ダングステンレンガ",
+        "rgb": [
+            132,
+            157,
+            126
+        ],
+        "warning_level": 0,
+        "name_en": "Tungsten Brick"
+    },
+    {
+        "id": 120,
+        "name": "チタニウム鉱石",
+        "rgb": [
+            57,
+            85,
+            101
+        ],
+        "warning_level": 0,
+        "name_en": "Titanium Ore"
+    },
+    {
+        "id": 121,
+        "name": "チタンせきブロック",
+        "rgb": [
+            86,
+            85,
+            91
+        ],
+        "warning_level": 0,
+        "name_en": "Titaniumstone Block"
+    },
+    {
+        "id": 122,
+        "name": "泥岩レンガ",
+        "rgb": [
+            92,
+            68,
+            73
+        ],
+        "warning_level": 0,
+        "name_en": "Mudstone Block"
+    },
+    {
+        "id": 123,
+        "name": "鉄鉱石",
+        "rgb": [
+            140,
+            101,
+            80
+        ],
+        "warning_level": 0,
+        "name_en": "Iron Ore"
+    },
+    {
+        "id": 124,
+        "name": "鉄レンガ",
+        "rgb": [
+            190,
+            160,
+            140
+        ],
+        "warning_level": 0,
+        "name_en": "Iron Brick"
+    },
+    {
+        "id": 125,
+        "name": "デモナイト鉱石",
+        "rgb": [
+            98,
+            95,
+            167
+        ],
+        "warning_level": 0,
+        "name_en": "Demonite Ore"
+    },
+    {
+        "id": 126,
+        "name": "デモナイトレンガ",
+        "rgb": [
+            98,
+            95,
+            167
+        ],
+        "warning_level": 0,
+        "name_en": "Demonite Brick"
+    },
+    {
+        "id": 127,
+        "name": "銅鉱石",
+        "rgb": [
+            150,
+            67,
+            22
+        ],
+        "warning_level": 0,
+        "name_en": "Copper Ore"
+    },
+    {
+        "id": 128,
+        "name": "銅メッキ",
+        "rgb": [
+            150,
+            67,
+            22
+        ],
+        "warning_level": 0,
+        "name_en": "Copper Plating"
+    },
+    {
+        "id": 129,
+        "name": "銅レンガ",
+        "rgb": [
+            150,
+            67,
+            22
+        ],
+        "warning_level": 0,
+        "name_en": "Copper Brick"
+    },
+    {
+        "id": 130,
+        "name": "トカゲ族レンガ",
+        "rgb": [
+            141,
+            55,
+            0
+        ],
+        "warning_level": 0,
+        "name_en": "Lihzahrd Brick"
+    },
+    {
+        "id": 131,
+        "name": "トパーズジェムスパークブロック",
+        "rgb": [
+            250,
+            255,
+            79
+        ],
+        "warning_level": 0,
+        "name_en": "Topaz Gemspark Block"
+    },
+    {
+        "id": 132,
+        "name": "トパーズブロック",
+        "rgb": [
+            160,
+            117,
+            57
+        ],
+        "warning_level": 0,
+        "name_en": "Topaz Block"
+    },
+    {
+        "id": 133,
+        "name": "鉛鉱石",
+        "rgb": [
+            62,
+            82,
+            114
+        ],
+        "warning_level": 0,
+        "name_en": "Lead Ore"
+    },
+    {
+        "id": 134,
+        "name": "鉛レンガ",
+        "rgb": [
+            85,
+            113,
+            122
+        ],
+        "warning_level": 0,
+        "name_en": "Lead Brick"
+    },
+    {
+        "id": 135,
+        "name": "滑らかな花崗岩ブロック",
+        "rgb": [
+            50,
+            46,
+            104
+        ],
+        "warning_level": 0,
+        "name_en": "Smooth Granite Block"
+    },
+    {
+        "id": 136,
+        "name": "滑らかな大理石ブロック",
+        "rgb": [
+            168,
+            178,
+            203
+        ],
+        "warning_level": 0,
+        "name_en": "Smooth Marble Block"
+    },
+    {
+        "id": 137,
+        "name": "滑らかな砂岩",
+        "rgb": [
+            178,
+            114,
+            68
+        ],
+        "warning_level": 0,
+        "name_en": "Smooth Sandstone"
+    },
+    {
+        "id": 138,
+        "name": "肉ブロック",
+        "rgb": [
+            134,
+            22,
+            34
+        ],
+        "warning_level": 0,
+        "name_en": "Flesh Block"
+    },
+    {
+        "id": 139,
+        "name": "ネビュラのカケラブロック",
+        "rgb": [
+            160,
+            87,
+            234
+        ],
+        "warning_level": 0,
+        "name_en": "Nebula Fragment Block"
+    },
+    {
+        "id": 140,
+        "name": "ネビュラレンガ",
+        "rgb": [
+            249,
+            170,
+            236
+        ],
+        "warning_level": 0,
+        "name_en": "Nebula Brick"
+    },
+    {
+        "id": 141,
+        "name": "パールストーンレンガ",
+        "rgb": [
+            237,
+            224,
+            217
+        ],
+        "warning_level": 0,
+        "name_en": "Pearlstone Brick"
+    },
+    {
+        "id": 142,
+        "name": "灰ブロック",
+        "rgb": [
+            68,
+            68,
+            76
+        ],
+        "warning_level": 0,
+        "name_en": "Ash Block"
+    },
+    {
+        "id": 143,
+        "name": "歯車",
+        "rgb": [
+            120,
+            118,
+            100
+        ],
+        "warning_level": 0,
+        "name_en": "Cog"
+    },
+    {
+        "id": 144,
+        "name": "蜂蜜滴るブロック",
+        "rgb": [
+            255,
+            156,
+            12
+        ],
+        "warning_level": 0,
+        "name_en": "Honeyfall Block"
+    },
+    {
+        "id": 145,
+        "name": "蜂蜜ブロック",
+        "rgb": [
+            254,
+            156,
+            11
+        ],
+        "warning_level": 0,
+        "name_en": "Honey Block"
+    },
+    {
+        "id": 146,
+        "name": "バブルガムブロック",
+        "rgb": [
+            235,
+            38,
+            231
+        ],
+        "warning_level": 0,
+        "name_en": "Bubblegum Block"
+    },
+    {
+        "id": 147,
+        "name": "パラジウムブロック",
+        "rgb": [
+            238,
+            89,
+            49
+        ],
+        "warning_level": 0,
+        "name_en": "Palladium Block"
+    },
+    {
+        "id": 148,
+        "name": "パラジウム柱",
+        "rgb": [
+            219,
+            71,
+            38
+        ],
+        "warning_level": 0,
+        "name_en": "Palladium Column"
+    },
+    {
+        "id": 149,
+        "name": "ピンクスライムブロック",
+        "rgb": [
+            249,
+            101,
+            189
+        ],
+        "warning_level": 0,
+        "name_en": "Pink Slime Block"
+    },
+    {
+        "id": 150,
+        "name": "ピンクチーム",
+        "rgb": [
+            224,
+            100,
+            242
+        ],
+        "warning_level": 0,
+        "name_en": "Pink Team Block"
+    },
+    {
+        "id": 151,
+        "name": "ピンクレンガ",
+        "rgb": [
+            107,
+            68,
+            99
+        ],
+        "warning_level": 0,
+        "name_en": "Pink Brick"
+    },
+    {
+        "id": 152,
+        "name": "プラチナ鉱石",
+        "rgb": [
+            152,
+            171,
+            198
+        ],
+        "warning_level": 0,
+        "name_en": "Platinum Ore"
+    },
+    {
+        "id": 153,
+        "name": "プラチナレンガ",
+        "rgb": [
+            152,
+            171,
+            198
+        ],
+        "warning_level": 0,
+        "name_en": "Platinum Brick"
+    },
+    {
+        "id": 154,
+        "name": "ブリキメッキ",
+        "rgb": [
+            129,
+            125,
+            93
+        ],
+        "warning_level": 0,
+        "name_en": "Tin Plating"
+    },
+    {
+        "id": 155,
+        "name": "ブリキレンガ",
+        "rgb": [
+            129,
+            125,
+            93
+        ],
+        "warning_level": 0,
+        "name_en": "Tin Brick"
+    },
+    {
+        "id": 156,
+        "name": "ヘルストーン",
+        "rgb": [
+            142,
+            66,
+            66
+        ],
+        "warning_level": 1,
+        "name_en": "Hellstone"
+    },
+    {
+        "id": 157,
+        "name": "ヘルストーンレンガ",
+        "rgb": [
+            142,
+            66,
+            66
+        ],
+        "warning_level": 0,
+        "name_en": "Hellstone Brick"
+    },
+    {
+        "id": 158,
+        "name": "干し草",
+        "rgb": [
+            153,
+            131,
+            44
+        ],
+        "warning_level": 0,
+        "name_en": "Hay"
+    },
+    {
+        "id": 159,
+        "name": "星屑レンガ",
+        "rgb": [
+            35,
+            200,
+            254
+        ],
+        "warning_level": 0,
+        "name_en": "Stardust Brick"
+    },
+    {
+        "id": 160,
+        "name": "骨ブロック",
+        "rgb": [
+            157,
+            157,
+            106
+        ],
+        "warning_level": 0,
+        "name_en": "Bone Block"
+    },
+    {
+        "id": 161,
+        "name": "ボルテックスのカケラブロック",
+        "rgb": [
+            0,
+            160,
+            170
+        ],
+        "warning_level": 0,
+        "name_en": "Vortex Fragment Block"
+    },
+    {
+        "id": 162,
+        "name": "ボルテックスレンガ",
+        "rgb": [
+            34,
+            220,
+            151
+        ],
+        "warning_level": 0,
+        "name_en": "Vortex Brick"
+    },
+    {
+        "id": 163,
+        "name": "真夜中の紙吹雪のブロック",
+        "rgb": [
+            14,
+            14,
+            14
+        ],
+        "warning_level": 0,
+        "name_en": "Midnight Confetti Block"
+    },
+    {
+        "id": 164,
+        "name": "ミスリル鉱石",
+        "rgb": [
+            91,
+            169,
+            169
+        ],
+        "warning_level": 0,
+        "name_en": "Mythril Ore"
+    },
+    {
+        "id": 165,
+        "name": "ミスリルレンガ",
+        "rgb": [
+            91,
+            169,
+            169
+        ],
+        "warning_level": 0,
+        "name_en": "Mythril Brick"
+    },
+    {
+        "id": 166,
+        "name": "緑チーム",
+        "rgb": [
+            39,
+            168,
+            96
+        ],
+        "warning_level": 0,
+        "name_en": "Green Team Block"
+    },
+    {
+        "id": 167,
+        "name": "緑の漆喰",
+        "rgb": [
+            131,
+            162,
+            161
+        ],
+        "warning_level": 0,
+        "name_en": "Green Stucco"
+    },
+    {
+        "id": 168,
+        "name": "緑レンガ",
+        "rgb": [
+            84,
+            100,
+            63
+        ],
+        "warning_level": 0,
+        "name_en": "Green Brick"
+    },
+    {
+        "id": 169,
+        "name": "メテオライト",
+        "rgb": [
+            103,
+            86,
+            84
+        ],
+        "warning_level": 0,
+        "name_en": "Meteorite"
+    },
+    {
+        "id": 170,
+        "name": "メテオライトレンガ",
+        "rgb": [
+            127,
+            116,
+            194
+        ],
+        "warning_level": 0,
+        "name_en": "Meteorite Brick"
+    },
+    {
+        "id": 171,
+        "name": "モミの木ブロック",
+        "rgb": [
+            26,
+            108,
+            69
+        ],
+        "warning_level": 0,
+        "name_en": "Pine Tree Block"
+    },
+    {
+        "id": 172,
+        "name": "やまいブロック",
+        "rgb": [
+            116,
+            94,
+            97
+        ],
+        "warning_level": 0,
+        "name_en": "Lesion Block"
+    },
+    {
+        "id": 173,
+        "name": "ゆきぐも",
+        "rgb": [
+            141,
+            163,
+            181
+        ],
+        "warning_level": 0,
+        "name_en": "Snow Cloud"
+    },
+    {
+        "id": 174,
+        "name": "雪ブロック",
+        "rgb": [
+            211,
+            236,
+            241
+        ],
+        "warning_level": 0,
+        "name_en": "Snow Block"
+    },
+    {
+        "id": 175,
+        "name": "雪レンガ",
+        "rgb": [
+            210,
+            235,
+            240
+        ],
+        "warning_level": 0,
+        "name_en": "Snow Brick"
+    },
+    {
+        "id": 176,
+        "name": "溶岩ブロック",
+        "rgb": [
+            253,
+            32,
+            3
+        ],
+        "warning_level": 0,
+        "name_en": "Lavafall Block"
+    },
+    {
+        "id": 177,
+        "name": "ルビージェムスパークブロック",
+        "rgb": [
+            254,
+            79,
+            79
+        ],
+        "warning_level": 0,
+        "name_en": "Ruby Gemspark Block"
+    },
+    {
+        "id": 178,
+        "name": "ルビーブロック",
+        "rgb": [
+            195,
+            96,
+            113
+        ],
+        "warning_level": 0,
+        "name_en": "Ruby Block"
+    },
+    {
+        "id": 179,
+        "name": "ルミナイト",
+        "rgb": [
+            85,
+            83,
+            82
+        ],
+        "warning_level": 0,
+        "name_en": "Luminite"
+    },
+    {
+        "id": 180,
+        "name": "ルミナイトレンガ",
+        "rgb": [
+            85,
+            83,
+            82
+        ],
+        "warning_level": 0,
+        "name_en": "Luminite Brick"
+    },
+    {
+        "id": 181,
+        "name": "巨大樹ワンド",
+        "rgb": [
+            151,
+            107,
+            75
+        ],
+        "warning_level": 0,
+        "name_en": "Living Wood Wand"
+    },
+    {
+        "id": 182,
+        "name": "蜂の巣ワンド",
+        "rgb": [
+            226,
+            124,
+            22
+        ],
+        "warning_level": 1,
+        "name_en": "Hive Wand"
+    },
+    {
+        "id": 183,
+        "name": "はっぱワンド",
+        "rgb": [
+            26,
+            196,
+            84
+        ],
+        "warning_level": 1,
+        "name_en": "Leaf Wand"
+    },
+    {
+        "id": 184,
+        "name": "マホガニーリーフワンド",
+        "rgb": [
+            131,
+            205,
+            12
+        ],
+        "warning_level": 1,
+        "name_en": "Mahogany Leaf Wand"
+    },
+    {
+        "id": 185,
+        "name": "マホガニーワンド",
+        "rgb": [
+            221,
+            136,
+            144
+        ],
+        "warning_level": 0,
+        "name_en": "Living Mahogany Wand"
+    },
+    {
+        "id": 186,
+        "name": "くさり",
+        "rgb": [
+            102,
+            102,
+            102
+        ],
+        "warning_level": 2,
+        "name_en": "Chain"
+    },
+    {
+        "id": 187,
+        "name": "蜘蛛の巣ロープ",
+        "rgb": [
+            223,
+            232,
+            233
+        ],
+        "warning_level": 2,
+        "name_en": "Cobweb Rope"
+    },
+    {
+        "id": 188,
+        "name": "シルクロープ",
+        "rgb": [
+            146,
+            136,
+            204
+        ],
+        "warning_level": 2,
+        "name_en": "Silk Rope"
+    },
+    {
+        "id": 189,
+        "name": "つたロープ",
+        "rgb": [
+            27,
+            215,
+            94
+        ],
+        "warning_level": 2,
+        "name_en": "Vine Rope"
+    },
+    {
+        "id": 190,
+        "name": "ロープ",
+        "rgb": [
+            137,
+            119,
+            67
+        ],
+        "warning_level": 2,
+        "name_en": "Rope"
+    }
+]
