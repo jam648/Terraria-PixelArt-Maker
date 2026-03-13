@@ -6,11 +6,35 @@ import pandas as pd
 from PIL import Image
 from converter import TerrariaConverter
 
-# ページ設定
+# ==========================================
+# ページ設定 (サイトのタイトル・アイコン・メニュー等の設定)
+# ==========================================
 st.set_page_config(
-    page_title="テラリア ドット絵メーカー / Terraria Pixel Art Maker",
+    page_title="テラリア ドット絵メーカー | Terraria Pixel Art Maker",
     page_icon="⛏️",
     layout="centered",
+    initial_sidebar_state="expanded",
+    menu_items={
+        "Get Help": "https://github.com/jam648/Terraria-PixelArt-Maker",
+        "Report a bug": "https://github.com/jam648/Terraria-PixelArt-Maker/issues",
+        "About": """
+        ### ⛏️ Terraria Pixel Art Maker
+        画像をアップロードするだけで、テラリアのブロックを使ったドット絵の設計図を自動生成するWebアプリです。
+
+        * 開発者: jam648
+        * バージョン: 1.0.0
+        """,
+    },
+)
+
+# --- 検索(SEO)用のメタタグ ---
+st.markdown(
+    """
+    <style>
+        /* UIの微調整用のCSSをここに書くこともできます */
+    </style>
+""",
+    unsafe_allow_html=True,
 )
 
 # --- 言語設定 ---
