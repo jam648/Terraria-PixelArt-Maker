@@ -22,7 +22,7 @@ st.set_page_config(
         画像をアップロードするだけで、テラリアのブロックを使ったドット絵の設計図を自動生成するWebアプリです。
 
         * 開発者: jam648
-        * バージョン: 1.0.0
+        * バージョン: 1.0.1
         """,
     },
 )
@@ -31,7 +31,7 @@ st.set_page_config(
 st.markdown(
     """
     <style>
-        /* UIの微調整用のCSSをここに書くこともできます */
+        /* UIの微調整用のCSS */
     </style>
 """,
     unsafe_allow_html=True,
@@ -136,12 +136,25 @@ st.write(_["desc"])
 tab_tool, tab_palette, tab_help = st.tabs([_["tab1"], _["tab2"], _["tab3"]])
 
 # ==========================================
+# セッションステートの初期化（データ消失防止策）
+# ==========================================
+if "conversion_result" not in st.session_state:
+    st.session_state.conversion_result = None
+if "last_uploaded_file" not in st.session_state:
+    st.session_state.last_uploaded_file = None
+
+# ==========================================
 # タブ1: 変換ツール
 # ==========================================
 with tab_tool:
     uploaded_file = st.file_uploader(_["upload"], type=["png", "jpg", "jpeg"])
 
+    # 新しいファイルがアップロードされたら過去の結果をリセットする
     if uploaded_file is not None:
+        if st.session_state.last_uploaded_file != uploaded_file.name:
+            st.session_state.conversion_result = None
+            st.session_state.last_uploaded_file = uploaded_file.name
+
         if st.button(_["run_btn"], use_container_width=True):
             with st.spinner(_["running"]):
                 converter = TerrariaConverter(palette_path="terraria_palette.json")
@@ -151,98 +164,103 @@ with tab_tool:
                     max_colors=max_colors,
                     use_dithering=use_dithering,
                 )
+                # 変換結果をセッションステート（メモリ）に保存！
+                st.session_state.conversion_result = result
 
-                if "error" in result:
-                    st.error(f"Error: {result['error']}")
-                else:
-                    st.success(_["success"])
+        # 変換結果が存在する場合のみ表示（ダウンロードボタンを押しても再表示される）
+        if st.session_state.conversion_result is not None:
+            result = st.session_state.conversion_result
 
-                    st.subheader(_["preview"])
-                    st.image(result["preview_image"], use_container_width=True)
+            if "error" in result:
+                st.error(f"Error: {result['error']}")
+            else:
+                st.success(_["success"])
 
-                    with st.expander(_["blueprint"]):
-                        st.write(_["blueprint_desc"])
-                        st.image(result["blueprint_image"], use_container_width=True)
+                st.subheader(_["preview"])
+                st.image(result["preview_image"], use_container_width=True)
 
-                    used_blocks = [b for b in result["block_list"] if b["count"] > 0]
-                    with st.expander(_["blocklist"]):
-                        header_no = "No"
-                        header_name = "ブロック名" if lang == "日本語" else "Block Name"
-                        header_count = "必要個数" if lang == "日本語" else "Count"
+                with st.expander(_["blueprint"]):
+                    st.write(_["blueprint_desc"])
+                    st.image(result["blueprint_image"], use_container_width=True)
 
-                        table_md = f"| {header_no} | {header_name} | {header_count} |\n|---|---|---|\n"
-                        for b in used_blocks:
-                            # 言語によって name か name_en を出し分ける
-                            b_name = (
-                                b["name"]
-                                if lang == "日本語"
-                                else b.get("name_en", b["name"])
-                            )
-                            table_md += f"| {b['new_id']} | {b_name} | {b['count']} |\n"
-                        st.markdown(table_md)
+                used_blocks = [b for b in result["block_list"] if b["count"] > 0]
+                with st.expander(_["blocklist"]):
+                    header_no = "No"
+                    header_name = "ブロック名" if lang == "日本語" else "Block Name"
+                    header_count = "必要個数" if lang == "日本語" else "Count"
 
-                    st.divider()
-                    st.subheader(_["download"])
-
-                    col1, col2 = st.columns(2)
-                    col3, col4 = st.columns(2)
-
-                    def img_to_bytes(img):
-                        buf = io.BytesIO()
-                        img.save(buf, format="PNG")
-                        return buf.getvalue()
-
-                    def csv_to_string(csv_data):
-                        buf = io.StringIO()
-                        writer = csv.writer(buf)
-                        writer.writerows(csv_data)
-                        return buf.getvalue().encode("utf-8-sig")
-
-                    def block_list_to_csv(blocks):
-                        buf = io.StringIO()
-                        writer = csv.writer(buf)
-                        writer.writerow([header_no, header_name, header_count])
-                        for b in blocks:
-                            b_name = (
-                                b["name"]
-                                if lang == "日本語"
-                                else b.get("name_en", b["name"])
-                            )
-                            writer.writerow([b["new_id"], b_name, b["count"]])
-                        return buf.getvalue().encode("utf-8-sig")
-
-                    with col1:
-                        st.download_button(
-                            _["dl_preview"],
-                            img_to_bytes(result["preview_image"]),
-                            "preview.png",
-                            "image/png",
-                            use_container_width=True,
+                    table_md = f"| {header_no} | {header_name} | {header_count} |\n|---|---|---|\n"
+                    for b in used_blocks:
+                        b_name = (
+                            b["name"]
+                            if lang == "日本語"
+                            else b.get("name_en", b["name"])
                         )
-                    with col2:
-                        st.download_button(
-                            _["dl_blueprint"],
-                            img_to_bytes(result["blueprint_image"]),
-                            "blueprint.png",
-                            "image/png",
-                            use_container_width=True,
+                        table_md += f"| {b['new_id']} | {b_name} | {b['count']} |\n"
+                    st.markdown(table_md)
+
+                st.divider()
+                st.subheader(_["download"])
+
+                col1, col2 = st.columns(2)
+                col3, col4 = st.columns(2)
+
+                def img_to_bytes(img):
+                    buf = io.BytesIO()
+                    img.save(buf, format="PNG")
+                    return buf.getvalue()
+
+                def csv_to_string(csv_data):
+                    buf = io.StringIO()
+                    writer = csv.writer(buf)
+                    writer.writerows(csv_data)
+                    return buf.getvalue().encode("utf-8-sig")
+
+                def block_list_to_csv(blocks):
+                    buf = io.StringIO()
+                    writer = csv.writer(buf)
+                    writer.writerow([header_no, header_name, header_count])
+                    for b in blocks:
+                        b_name = (
+                            b["name"]
+                            if lang == "日本語"
+                            else b.get("name_en", b["name"])
                         )
-                    with col3:
-                        st.download_button(
-                            _["dl_csv"],
-                            csv_to_string(result["csv_data"]),
-                            "design.csv",
-                            "text/csv",
-                            use_container_width=True,
-                        )
-                    with col4:
-                        st.download_button(
-                            _["dl_list"],
-                            block_list_to_csv(used_blocks),
-                            "block_list.csv",
-                            "text/csv",
-                            use_container_width=True,
-                        )
+                        writer.writerow([b["new_id"], b_name, b["count"]])
+                    return buf.getvalue().encode("utf-8-sig")
+
+                with col1:
+                    st.download_button(
+                        _["dl_preview"],
+                        img_to_bytes(result["preview_image"]),
+                        "preview.png",
+                        "image/png",
+                        use_container_width=True,
+                    )
+                with col2:
+                    st.download_button(
+                        _["dl_blueprint"],
+                        img_to_bytes(result["blueprint_image"]),
+                        "blueprint.png",
+                        "image/png",
+                        use_container_width=True,
+                    )
+                with col3:
+                    st.download_button(
+                        _["dl_csv"],
+                        csv_to_string(result["csv_data"]),
+                        "design.csv",
+                        "text/csv",
+                        use_container_width=True,
+                    )
+                with col4:
+                    st.download_button(
+                        _["dl_list"],
+                        block_list_to_csv(used_blocks),
+                        "block_list.csv",
+                        "text/csv",
+                        use_container_width=True,
+                    )
 
 # ==========================================
 # タブ2: 登録ブロック一覧
